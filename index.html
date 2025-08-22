@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mzansi Youth - Empowering South African youth through education, opportunities, and community">
+    <meta name="keywords" content="South Africa, youth, education, jobs, mentorship, community, bursaries">
+    <title>Mzansi Youth - Empowering South African Youth</title>
+    
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar container">
+            <div class="nav-brand">
+                <a href="#home" class="logo">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>Mzansi Youth</span>
+                </a>
+            </div>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link active" data-section="home">
+                        <i class="fas fa-home"></i> Home
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#education" class="nav-link" data-section="education">
+                        <i class="fas fa-book"></i> Education
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#opportunities" class="nav-link" data-section="opportunities">
+                        <i class="fas fa-briefcase"></i> Opportunities
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#mentorship" class="nav-link" data-section="mentorship">
+                        <i class="fas fa-handshake"></i> Mentorship
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#community" class="nav-link" data-section="community">
+                        <i class="fas fa-users"></i> Community
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#dashboard" class="nav-link" data-section="dashboard">
+                        <i class="fas fa-chart-line"></i> Dashboard
+                    </a>
+                </li>
+            </ul>
+            
+            <div class="nav-actions">
+                <div class="theme-switch-wrapper">
+                    <label class="theme-switch" for="themeSwitch">
+                        <input type="checkbox" id="themeSwitch">
+                        <div class="slider round"></div>
+                    </label>
+                </div>
+                <button class="profile-icon-btn" id="profileIconBtn">
+                    <i class="fas fa-user-circle"></i>
+                </button>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <div class="hero-section">
+                <div class="container">
+                    <div class="hero-content">
+                        <h1 class="hero-title">Empowering South African Youth</h1>
+                        <p class="hero-subtitle">Your gateway to education, career opportunities, mentorship, and community engagement</p>
+                        <div class="hero-cta">
+                            <button class="btn btn-primary" data-target="education">
+                                <i class="fas fa-book-open"></i> Start Learning
+                            </button>
+                            <button class="btn btn-outline" data-target="opportunities">
+                                <i class="fas fa-rocket"></i> Find Opportunities
+                            </button>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <img src="https://img.freepik.com/premium-vector/youth-day-south-africa-16-june-art-illustration_1316704-38587.jpg" alt="South African Youth" class="hero-graphic">
+                    </div>
+                </div>
+            </div>
+            
+            <div class="container">
+                <div class="features-section section-padding">
+                    <h2 class="section-title">Platform Features</h2>
+                    <div class="features-grid">
+                        <div class="feature-card" data-aos="fade-up">
+                            <div class="feature-icon"><i class="fas fa-graduation-cap"></i></div>
+                            <h3>Educational Resources</h3>
+                            <p>Access comprehensive study materials, online courses, and skill development programs designed specifically for South African youth.</p>
+                            <button class="btn btn-secondary" data-target="education">Explore</button>
+                        </div>
+                        <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                            <div class="feature-icon"><i class="fas fa-briefcase"></i></div>
+                            <h3>Career Opportunities</h3>
+                            <p>Discover jobs, internships, bursaries, and entrepreneurship programs from verified partners across South Africa.</p>
+                            <button class="btn btn-secondary" data-target="opportunities">Browse</button>
+                        </div>
+                        <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                            <div class="feature-icon"><i class="fas fa-handshake"></i></div>
+                            <h3>Mentorship Network</h3>
+                            <p>Connect with experienced professionals who can guide your personal and career development journey.</p>
+                            <button class="btn btn-secondary" data-target="mentorship">Connect</button>
+                        </div>
+                        <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                            <div class="feature-icon"><i class="fas fa-users"></i></div>
+                            <h3>Community Platform</h3>
+                            <p>Engage with peers, participate in events, and showcase your projects in a supportive community environment.</p>
+                            <button class="btn btn-secondary" data-target="community">Join</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section">
+            <div class="container">
+                <h2 class="section-title"><i class="fas fa-book-open"></i> Educational Resources</h2>
+                <div class="search-controls">
+                    <div class="search-bar">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Search courses or topics..." id="educationSearch">
+                    </div>
+                    <select id="educationFilter" class="filter-select">
+                        <option value="all">All Categories</option>
+                        <option value="coding">Coding</option>
+                        <option value="business">Business</option>
+                        <option value="matric">Matric Prep</option>
+                        <option value="stem">STEM</option>
+                        <option value="creative">Creative</option>
+                        <option value="soft-skills">Soft Skills</option>
+                    </select>
+                </div>
+                <div class="courses-grid" id="coursesGrid"></div>
+            </div>
+        </section>
+
+        <!-- Opportunities Section -->
+        <section id="opportunities" class="section">
+            <div class="container">
+                <h2 class="section-title"><i class="fas fa-briefcase"></i> Opportunities</h2>
+                <div class="search-controls">
+                    <div class="search-bar">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Search jobs, bursaries, internships..." id="opportunitiesSearch">
+                    </div>
+                    <select id="opportunitiesFilter" class="filter-select">
+                        <option value="all">All Types</option>
+                        <option value="jobs">Jobs</option>
+                        <option value="bursaries">Bursaries</option>
+                        <option value="internships">Internships</option>
+                        <option value="learnerships">Learnerships</option>
+                        <option value="volunteering">Volunteering</option>
+                    </select>
+                </div>
+                <div class="opportunities-grid" id="opportunitiesGrid"></div>
+            </div>
+        </section>
+
+        <!-- Mentorship Section -->
+        <section id="mentorship" class="section">
+            <div class="container">
+                <h2 class="section-title"><i class="fas fa-handshake"></i> Mentorship Network</h2>
+                <div class="search-controls">
+                    <div class="search-bar">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Search mentors by expertise..." id="mentorSearch">
+                    </div>
+                    <select id="mentorFilter" class="filter-select">
+                        <option value="all">All Expertise</option>
+                        <option value="technology">Technology</option>
+                        <option value="business">Business</option>
+                        <option value="engineering">Engineering</option>
+                        <option value="finance">Finance</option>
+                        <option value="design">Design</option>
+                        <option value="marketing">Marketing</option>
+                    </select>
+                </div>
+                <div class="mentors-grid" id="mentorsGrid"></div>
+            </div>
+        </section>
+
+        <!-- Community Section -->
+        <section id="community" class="section">
+            <div class="container">
+                <h2 class="section-title"><i class="fas fa-users"></i> Community Dashboard</h2>
+                <div class="community-actions">
+                    <button class="btn btn-primary" id="createPostBtn">
+                        <i class="fas fa-plus"></i> Create Post
+                    </button>
+                    <button class="btn btn-secondary" id="myPostsBtn">
+                        <i class="fas fa-bookmark"></i> My Posts
+                    </button>
+                    <button class="btn btn-outline" id="eventsBtn">
+                        <i class="fas fa-calendar"></i> Events
+                    </button>
+                </div>
+                <div class="community-feed" id="communityFeed"></div>
+            </div>
+        </section>
+
+        <!-- Dashboard Section -->
+        <section id="dashboard" class="section">
+            <div class="container">
+                <h2 class="section-title"><i class="fas fa-chart-line"></i> Personal Dashboard</h2>
+                <div class="dashboard-summary">
+                    <div class="summary-card">
+                        <h3><i class="fas fa-graduation-cap"></i> Learning Progress</h3>
+                        <div class="stat-number" id="totalCourses">0</div>
+                        <p>Courses Enrolled</p>
+                    </div>
+                    <div class="summary-card">
+                        <h3><i class="fas fa-bookmark"></i> Saved Items</h3>
+                        <div class="stat-number" id="savedItems">0</div>
+                        <p>Opportunities Saved</p>
+                    </div>
+                    <div class="summary-card">
+                        <h3><i class="fas fa-users"></i> Network</h3>
+                        <div class="stat-number" id="connections">0</div>
+                        <p>Mentor Connections</p>
+                    </div>
+                </div>
+                <div class="dashboard-widgets">
+                    <div class="widget">
+                        <h3><i class="fas fa-book"></i> My Courses</h3>
+                        <ul class="widget-list" id="myCoursesList">
+                            <li>No courses enrolled yet. <a href="#education" data-target="education">Browse courses</a></li>
+                        </ul>
+                    </div>
+                    <div class="widget">
+                        <h3><i class="fas fa-briefcase"></i> Saved Opportunities</h3>
+                        <ul class="widget-list" id="savedOpportunitiesList">
+                            <li>No opportunities saved yet. <a href="#opportunities" data-target="opportunities">Browse opportunities</a></li>
+                        </ul>
+                    </div>
+                    <div class="widget">
+                        <h3><i class="fas fa-handshake"></i> My Mentors</h3>
+                        <ul class="widget-list" id="myMentorsList">
+                            <li>No mentor connections yet. <a href="#mentorship" data-target="mentorship">Find mentors</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section about">
+                    <h4 class="logo"><i class="fas fa-graduation-cap"></i> Mzansi Youth</h4>
+                    <p>Empowering the next generation of South African leaders, innovators, and creators.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home" data-target="home">Home</a></li>
+                        <li><a href="#education" data-target="education">Education</a></li>
+                        <li><a href="#opportunities" data-target="opportunities">Opportunities</a></li>
+                        <li><a href="#mentorship" data-target="mentorship">Mentorship</a></li>
+                        <li><a href="#community" data-target="community">Community</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section support">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#" id="helpCenterBtn">Help Center</a></li>
+                        <li><a href="#" id="contactBtn">Contact Us</a></li>
+                        <li><a href="#" id="privacyBtn">Privacy Policy</a></li>
+                        <li><a href="#" id="termsBtn">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section contact">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-envelope"></i> info@mzansiyouth.co.za</p>
+                    <p><i class="fas fa-phone"></i> +27 11 123 4567</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Cape Town, South Africa</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Mzansi Youth. All rights reserved. Made with ❤️ for South African youth.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Authentication Modal -->
+    <div id="authModal" class="modal">
+        <div class="modal-content auth-modal-content">
+            <span class="close-btn">&times;</span>
+            <div class="auth-tabs">
+                <button class="tab-btn active" data-tab="login">Login</button>
+                <button class="tab-btn" data-tab="register">Register</button>
+            </div>
+            <div id="loginForm" class="auth-form active">
+                <h3>Welcome Back!</h3>
+                <form id="loginFormElement">
+                    <div class="form-group">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" name="email" placeholder="Email Address" required>
+                    </div>
+                    <div class="form-group">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" name="password" placeholder="Password" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full-width">Login</button>
+                </form>
+                <p class="auth-footer">Don't have an account? <a href="#" class="switch-tab" data-tab="register">Register here</a></p>
+            </div>
+            <div id="registerForm" class="auth-form">
+                <h3>Join Our Community</h3>
+                <form id="registerFormElement">
+                    <div class="form-group">
+                        <i class="fas fa-user"></i>
+                        <input type="text" name="fullName" placeholder="Full Name" required>
+                    </div>
+                    <div class="form-group">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" name="email" placeholder="Email Address" required>
+                    </div>
+                    <div class="form-group">
+                        <i class="fas fa-graduation-cap"></i>
+                        <select name="education" required>
+                            <option value="">Select Education Level</option>
+                            <option value="grade-8-9">Grade 8-9</option>
+                            <option value="grade-10-11">Grade 10-11</option>
+                            <option value="matric">Matric (Grade 12)</option>
+                            <option value="tertiary">Tertiary Student</option>
+                            <option value="graduate">Graduate</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" name="password" placeholder="Password" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full-width">Register</button>
+                </form>
+                <p class="auth-footer">Already have an account? <a href="#" class="switch-tab" data-tab="login">Login here</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Details Modal -->
+    <div id="detailsModal" class="modal">
+        <div class="modal-content details-modal-content">
+            <span class="close-btn">&times;</span>
+            <div id="detailsContent"></div>
+        </div>
+    </div>
+
+    <!-- Create Post Modal -->
+    <div id="createPostModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h3>Create a New Post</h3>
+            <form id="postForm">
+                <div class="form-group">
+                    <select id="postType" required>
+                        <option value="">Select Post Type</option>
+                        <option value="question">Question</option>
+                        <option value="achievement">Achievement</option>
+                        <option value="general">General Discussion</option>
+                        <option value="tip">Study Tip</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <textarea id="postContent" placeholder="What's on your mind? Share your thoughts, questions, or achievements with the community..." required></textarea>
+                </div>
+                <div class="post-actions">
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i> Post
+                    </button>
+                    <button type="button" class="btn btn-outline" id="cancelPostBtn">Cancel</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Notification -->
+    <div id="notification" class="notification">
+        <div class="notification-content">
+            <i class="notification-icon fas fa-check-circle"></i>
+            <span class="notification-message"></span>
+        </div>
+    </div>
+
+    <!-- Loading Spinner -->
+    <div id="loadingSpinner" class="loading-spinner">
+        <div class="spinner"></div>
+        <p>Loading...</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
